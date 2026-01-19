@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecurePay Portal | Professional Payment Processing</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Header with Trust Indicators -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div class="logo-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>SecurePay<span>Portal</span></h1>
+                        <p class="tagline">Bank-Grade Payment Processing</p>
+                    </div>
+                </div>
+                
+                <div class="trust-indicators">
+                    <div class="trust-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>PCI DSS Compliant</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-lock"></i>
+                        <span>256-bit Encryption</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-globe"></i>
+                        <span>Global Payments</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="trust-badge">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Verified Payoneer Partner</span>
+                    </div>
+                    
+                    <h2 class="hero-title">Secure, Professional Payment Processing</h2>
+                    <p class="hero-subtitle">Enterprise-grade payment portal with bank-level security. All transactions processed through Payoneer's secure global platform.</p>
+                    
+                    <div class="hero-features">
+                        <div class="feature">
+                            <i class="fas fa-bolt"></i>
+                            <div>
+                                <h4>Instant Processing</h4>
+                                <p>Real-time payment verification</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-handshake"></i>
+                            <div>
+                                <h4>Zero Fraud Liability</h4>
+                                <p>Protected by Payoneer's security</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-globe-americas"></i>
+                            <div>
+                                <h4>150+ Currencies</h4>
+                                <p>Accept payments worldwide</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="visual-card">
+                        <div class="card-shine"></div>
+                        <div class="card-content">
+                            <div class="card-header">
+                                <i class="fas fa-lock"></i>
+                                <span>SECURE CONNECTION</span>
+                            </div>
+                            <div class="card-chip">
+                                <i class="fas fa-microchip"></i>
+                            </div>
+                            <div class="card-numbers">
+                                <div class="number-block">••••</div>
+                                <div class="number-block">••••</div>
+                                <div class="number-block">••••</div>
+                                <div class="number-block">••••</div>
+                            </div>
+                            <div class="card-footer">
+                                <div class="card-brand">
+                                    <i class="fab fa-cc-visa"></i>
+                                    <i class="fab fa-cc-mastercard"></i>
+                                    <i class="fab fa-cc-amex"></i>
+                                </div>
+                                <div class="secure-text">
+                                    <i class="fas fa-shield-check"></i>
+                                    <span>Payoneer Secure</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Section -->
+    <main class="payment-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Initiate Secure Payment</h2>
+                <p>Enter payment details below. You'll be redirected to Payoneer's secure payment page to complete the transaction.</p>
+            </div>
+            
+            <div class="payment-container">
+                <div class="payment-card">
+                    <div class="payment-header">
+                        <h3><i class="fas fa-credit-card"></i> Payment Details</h3>
+                        <div class="secure-badge">
+                            <i class="fas fa-lock"></i>
+                            <span>Secure Form</span>
+                        </div>
+                    </div>
+                    
+                    <div class="payment-body">
+                        <!-- Amount Input -->
+                        <div class="form-group">
+                            <label for="amount">
+                                <i class="fas fa-dollar-sign"></i> Payment Amount
+                                <span class="required">*</span>
+                            </label>
+                            <div class="input-with-icon">
+                                <i class="fas fa-money-bill-wave"></i>
+                                <input 
+                                    type="number" 
+                                    id="amount" 
+                                    name="amount"
+                                    min="1"
+                                    max="10000"
+                                    step="0.01"
+                                    placeholder="Enter amount (e.g., 100.00)"
+                                    required
+                                >
+                                <div class="currency-selector">
+                                    <select id="currency">
+                                        <option value="USD" selected>USD</option>
+                                        <option value="EUR">EUR</option>
+                                        <option value="GBP">GBP</option>
+                                        <option value="CAD">CAD</option>
+                                        <option value="AUD">AUD</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="input-hint">Minimum: $1.00 | Maximum: $10,000.00</div>
+                        </div>
+                        
+                        <!-- Dynamic Amount Display -->
+                        <div class="amount-display">
+                            <div class="amount-card">
+                                <div class="amount-label">You will pay:</div>
+                                <div class="amount-value">
+                                    <span id="currencySymbol">$</span>
+                                    <span id="displayAmount">0.00</span>
+                                </div>
+                                <div class="amount-currency">
+                                    <span id="displayCurrency">USD</span>
+                                </div>
+                            </div>
+                            <div class="amount-note">
+                                <i class="fas fa-info-circle"></i>
+                                <span>Amount shown is the total you'll be charged</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Payment Button -->
+                        <div class="payment-action">
+                            <button id="payButton" class="pay-button" disabled>
+                                <span class="button-text">
+                                    <i class="fas fa-lock"></i> 
+                                    Proceed to Secure Payment
+                                </span>
+                                <span class="button-subtext">You'll be redirected to Payoneer</span>
+                            </button>
+                            
+                            <div class="payment-security">
+                                <div class="security-item">
+                                    <i class="fas fa-shield-check"></i>
+                                    <span>No card details collected on this site</span>
+                                </div>
+                                <div class="security-item">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    <span>Payoneer handles all payment processing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Payment Process Explanation -->
+                <div class="process-card">
+                    <h3><i class="fas fa-random"></i> How It Works</h3>
+                    
+                    <div class="process-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Enter Amount</h4>
+                                <p>Specify the payment amount on this secure page</p>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Redirect to Payoneer</h4>
+                                <p>Click "Pay Now" to go to Payoneer's secure payment page</p>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Complete Payment</h4>
+                                <p>Enter card/bank details only on Payoneer's PCI-compliant platform</p>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Confirmation</h4>
+                                <p>Receive payment confirmation from Payoneer</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="legal-notice">
+                        <h4><i class="fas fa-gavel"></i> Legal & Security Compliance</h4>
+                        <p>This portal follows Payoneer's Terms of Service and PCI-DSS security standards by redirecting to Payoneer for payment processing. We never collect, store, or process card details on our servers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Success/Info Section -->
+    <section class="info-section">
+        <div class="container">
+            <div class="info-card">
+                <div class="info-icon">
+                    <i class="fas fa-envelope-open-text"></i>
+                </div>
+                <div class="info-content">
+                    <h3>Payment Confirmation Process</h3>
+                    <p>After completing payment on Payoneer's secure page:</p>
+                    
+                    <div class="info-details">
+                        <div class="info-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Payoneer Email Confirmation</h4>
+                                <p>You'll receive a payment receipt directly from Payoneer</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-exchange-alt"></i>
+                            <div>
+                                <h4>Funds Transfer</h4>
+                                <p>Payment goes directly to the merchant's Payoneer account</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-bank"></i>
+                            <div>
+                                <h4>Withdrawal to Bank</h4>
+                                <p>Merchant withdraws funds from Payoneer dashboard to their local bank account (typically 1-2 business days)</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="support-note">
+                        <i class="fas fa-headset"></i>
+                        <div>
+                            <p><strong>Need help?</strong> For payment issues, contact Payoneer support directly. For portal questions, contact our support team.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h3>SecurePay<span>Portal</span></h3>
+                        <p>Professional Payment Solutions</p>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Security</h4>
+                        <a href="#">PCI Compliance</a>
+                        <a href="#">Encryption</a>
+                        <a href="#">Privacy Policy</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Payment Methods</h4>
+                        <a href="#">Credit/Debit Cards</a>
+                        <a href="#">Bank Transfer</a>
+                        <a href="#">Payoneer</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Support</h4>
+                        <a href="#">Contact Us</a>
+                        <a href="#">FAQ</a>
+                        <a href="#">Payment Status</a>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <div class="copyright">
+                        <p>&copy; 2026 SecurePayPortal. All rights reserved.</p>
+                        <p class="disclaimer">This is a secure payment portal. We do not store or process card details. All payments are handled by Payoneer.</p>
+                    </div>
+                    
+                    <div class="compliance-badges">
+                        <div class="badge">
+                            <i class="fas fa-user-shield"></i>
+                            <span>GDPR Compliant</span>
+                        </div>
+                        <div class="badge">
+                            <i class="fas fa-lock"></i>
+                            <span>SSL Secured</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
